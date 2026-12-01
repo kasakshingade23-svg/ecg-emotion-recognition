@@ -1,0 +1,29 @@
+{
+  "datasets": [
+    "peakaffect"
+  ],
+  "subjects": 20,
+  "trials": 120,
+  "class_counts": {
+    "arousal": {
+      "High": 92,
+      "Low": 17,
+      "midpoint": 11
+    },
+    "valence": {
+      "High": 45,
+      "Low": 70,
+      "midpoint": 5
+    },
+    "quadrant": {
+      "HAHV": 34,
+      "HALV": 57,
+      "LAHV": 6,
+      "LALV": 9,
+      "midpoint": 14
+    }
+  },
+  "baseline_present": 120,
+  "baseline_eligible": 120,
+  "requested_window_seconds": 30.0
+}

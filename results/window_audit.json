@@ -1,0 +1,29 @@
+{
+  "trials": 120,
+  "overlap_fraction": 0.5,
+  "notch_setting": "auto",
+  "bandpass_hz": [
+    0.5,
+    40.0
+  ],
+  "durations_seconds": {
+    "10": {
+      "accepted": 4456,
+      "rejected_invalid": 0,
+      "with_matched_baseline": 4456,
+      "trials_too_short": 0
+    },
+    "30": {
+      "accepted": 1374,
+      "rejected_invalid": 0,
+      "with_matched_baseline": 1374,
+      "trials_too_short": 0
+    },
+    "60": {
+      "accepted": 594,
+      "rejected_invalid": 0,
+      "with_matched_baseline": 587,
+      "trials_too_short": 13
+    }
+  }
+}

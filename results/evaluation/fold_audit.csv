@@ -1,0 +1,70 @@
+task,protocol,fold,train_windows,test_windows,train_trials,test_trials,test_subjects,missing_train_classes,feature_count
+arousal,loso,LOSO-01,1223,26,106,3,peakaffect/01,,10
+arousal,loso,LOSO-02,1181,68,103,6,peakaffect/02,,10
+arousal,loso,LOSO-03,1210,39,105,4,peakaffect/03,,10
+arousal,loso,LOSO-04,1179,70,103,6,peakaffect/04,,10
+arousal,loso,LOSO-05,1181,68,103,6,peakaffect/05,,10
+arousal,loso,LOSO-06,1181,68,103,6,peakaffect/06,,10
+arousal,loso,LOSO-07,1179,70,103,6,peakaffect/07,,10
+arousal,loso,LOSO-08,1185,64,104,5,peakaffect/08,,10
+arousal,loso,LOSO-09,1190,59,104,5,peakaffect/09,,10
+arousal,loso,LOSO-10,1179,70,103,6,peakaffect/10,,10
+arousal,loso,LOSO-11,1181,68,103,6,peakaffect/11,,10
+arousal,loso,LOSO-12,1181,68,103,6,peakaffect/12,,10
+arousal,loso,LOSO-13,1207,42,105,4,peakaffect/13,,10
+arousal,loso,LOSO-14,1181,68,103,6,peakaffect/14,,10
+arousal,loso,LOSO-15,1192,57,105,4,peakaffect/15,,10
+arousal,loso,LOSO-16,1179,70,103,6,peakaffect/16,,10
+arousal,loso,LOSO-17,1181,68,103,6,peakaffect/17,,10
+arousal,loso,LOSO-18,1181,68,103,6,peakaffect/18,,10
+arousal,loso,LOSO-19,1179,70,103,6,peakaffect/19,,10
+arousal,loso,LOSO-20,1181,68,103,6,peakaffect/20,,10
+arousal,subject_dependent,Within-1,850,399,70,39,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+arousal,subject_dependent,Within-2,837,412,73,36,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+arousal,subject_dependent,Within-3,811,438,75,34,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+valence,loso,LOSO-01,1282,38,111,4,peakaffect/01,,10
+valence,loso,LOSO-02,1252,68,109,6,peakaffect/02,,10
+valence,loso,LOSO-03,1252,68,109,6,peakaffect/03,,10
+valence,loso,LOSO-04,1250,70,109,6,peakaffect/04,,10
+valence,loso,LOSO-05,1252,68,109,6,peakaffect/05,,10
+valence,loso,LOSO-06,1252,68,109,6,peakaffect/06,,10
+valence,loso,LOSO-07,1250,70,109,6,peakaffect/07,,10
+valence,loso,LOSO-08,1252,68,109,6,peakaffect/08,,10
+valence,loso,LOSO-09,1252,68,109,6,peakaffect/09,,10
+valence,loso,LOSO-10,1251,69,110,5,peakaffect/10,,10
+valence,loso,LOSO-11,1252,68,109,6,peakaffect/11,,10
+valence,loso,LOSO-12,1261,59,110,5,peakaffect/12,,10
+valence,loso,LOSO-13,1262,58,110,5,peakaffect/13,,10
+valence,loso,LOSO-14,1252,68,109,6,peakaffect/14,,10
+valence,loso,LOSO-15,1252,68,109,6,peakaffect/15,,10
+valence,loso,LOSO-16,1250,70,109,6,peakaffect/16,,10
+valence,loso,LOSO-17,1252,68,109,6,peakaffect/17,,10
+valence,loso,LOSO-18,1252,68,109,6,peakaffect/18,,10
+valence,loso,LOSO-19,1250,70,109,6,peakaffect/19,,10
+valence,loso,LOSO-20,1252,68,109,6,peakaffect/20,,10
+valence,subject_dependent,Within-1,889,431,75,40,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+valence,subject_dependent,Within-2,862,458,76,39,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+valence,subject_dependent,Within-3,889,431,79,36,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+quadrant,loso,LOSO-01,1201,26,103,3,peakaffect/01,,10
+quadrant,loso,LOSO-02,1159,68,100,6,peakaffect/02,,10
+quadrant,loso,LOSO-03,1188,39,102,4,peakaffect/03,,10
+quadrant,loso,LOSO-04,1157,70,100,6,peakaffect/04,,10
+quadrant,loso,LOSO-05,1159,68,100,6,peakaffect/05,,10
+quadrant,loso,LOSO-06,1159,68,100,6,peakaffect/06,,10
+quadrant,loso,LOSO-07,1157,70,100,6,peakaffect/07,,10
+quadrant,loso,LOSO-08,1163,64,101,5,peakaffect/08,,10
+quadrant,loso,LOSO-09,1168,59,101,5,peakaffect/09,,10
+quadrant,loso,LOSO-10,1158,69,101,5,peakaffect/10,,10
+quadrant,loso,LOSO-11,1159,68,100,6,peakaffect/11,,10
+quadrant,loso,LOSO-12,1168,59,101,5,peakaffect/12,,10
+quadrant,loso,LOSO-13,1197,30,103,3,peakaffect/13,,10
+quadrant,loso,LOSO-14,1159,68,100,6,peakaffect/14,,10
+quadrant,loso,LOSO-15,1170,57,102,4,peakaffect/15,,10
+quadrant,loso,LOSO-16,1157,70,100,6,peakaffect/16,,10
+quadrant,loso,LOSO-17,1159,68,100,6,peakaffect/17,,10
+quadrant,loso,LOSO-18,1159,68,100,6,peakaffect/18,,10
+quadrant,loso,LOSO-19,1157,70,100,6,peakaffect/19,,10
+quadrant,loso,LOSO-20,1159,68,100,6,peakaffect/20,,10
+quadrant,subject_dependent,Within-1,792,435,68,38,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+quadrant,subject_dependent,Within-2,846,381,70,36,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10
+quadrant,subject_dependent,Within-3,816,411,74,32,"peakaffect/01, peakaffect/02, peakaffect/03, peakaffect/04, peakaffect/05, peakaffect/06, peakaffect/07, peakaffect/08, peakaffect/09, peakaffect/10, peakaffect/11, peakaffect/12, peakaffect/13, peakaffect/14, peakaffect/15, peakaffect/16, peakaffect/17, peakaffect/18, peakaffect/19, peakaffect/20",,10

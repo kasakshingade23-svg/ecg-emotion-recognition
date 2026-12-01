@@ -1,0 +1,10 @@
+{
+  "source": "PeakAffectDS v1.0 - Participant 01 - Stimulus 06-01",
+  "label": "HAHV",
+  "kind": "dataset",
+  "notes": "Reported arousal 5/7 and valence 5/7. This participant is in the demonstration model's training cohort. Lead II was resampled from 2,000 to 256 Hz.",
+  "units": "mV",
+  "notch_hz": null,
+  "doi": "https://doi.org/10.5281/zenodo.6403363",
+  "attribution": "Greene, Livingstone, and Szymanski (2022). Adapted by resampling. The academic sample uses CC BY-NC-SA 4.0 per the Affective Data Science Lab."
+}

@@ -1,0 +1,52 @@
+{
+  "input_windows": 1374,
+  "subjects": 20,
+  "trials": 120,
+  "window_seconds": 30,
+  "feature_selection_mode": "rfe",
+  "seed": 2026,
+  "epochs": 4,
+  "waveform_rate_hz": 100,
+  "models": [
+    "Majority baseline",
+    "Logistic regression",
+    "SVM",
+    "Random forest",
+    "KNN",
+    "XGBoost",
+    "1D-CNN",
+    "CNN-LSTM"
+  ],
+  "notices": [],
+  "deployment": {
+    "feature_columns": [
+      "r_amplitude",
+      "signal_excess_kurtosis",
+      "signal_variance",
+      "signal_skewness",
+      "qt_proxy_ms",
+      "dwt_a5_energy_frac",
+      "qt_rr_ratio",
+      "mean_rr_ms",
+      "dwt_d2_energy_frac",
+      "dwt_d3_energy_frac"
+    ],
+    "classes": [
+      "HAHV",
+      "HALV",
+      "LAHV",
+      "LALV"
+    ],
+    "window_seconds": 30,
+    "model_name": "Random forest",
+    "dataset": "peakaffect",
+    "descriptive_only": true,
+    "probability_calibrated": false,
+    "overlap_fraction": 0.5,
+    "analysis_sampling_rate_hz": 256.0,
+    "training_subjects": 20,
+    "training_trials": 106,
+    "deployment": "fit",
+    "shap": "TreeSHAP on the full-fitted quadrant random forest (descriptive in-sample explanation)"
+  }
+}
